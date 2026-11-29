@@ -1,0 +1,120 @@
+{
+  "ponentes": [
+    {
+      "nombre": "ANDRÉS CHULLUNCUY CENTENO",
+      "archivo": "ponentes/andres-chulluncuy-centeno.pdf"
+    },
+    {
+      "nombre": "BREGGY MALPARTIDA",
+      "archivo": "ponentes/breggy-malpartida.pdf"
+    },
+    {
+      "nombre": "CARLOS CHIRRE",
+      "archivo": "ponentes/carlos-chirre.pdf"
+    },
+    {
+      "nombre": "EDHILSON SALVADOR LIRION",
+      "archivo": "ponentes/edhilson-salvador-lirion.pdf"
+    },
+    {
+      "nombre": "FRANCESCO PEÑA GARCÍA",
+      "archivo": "ponentes/francesco-pena-garcia.pdf"
+    },
+    {
+      "nombre": "HERNÁN NECIOSUP",
+      "archivo": "ponentes/hernan-neciosup.pdf"
+    },
+    {
+      "nombre": "IRÁN CHÁVEZ MACEDO",
+      "archivo": "ponentes/iran-chavez-macedo.pdf"
+    },
+    {
+      "nombre": "NELSON BERROCAL HUAMANÍ",
+      "archivo": "ponentes/nelson-berrocal-huamani.pdf"
+    }
+  ],
+  "asistentes": [
+    {
+      "nombre": "ALEX OYOLA VARGAS",
+      "archivo": "asistentes/alex-oyola-vargas.pdf"
+    },
+    {
+      "nombre": "ANGEL HUALLPA ORTIZ",
+      "archivo": "asistentes/angel-huallpa-ortiz.pdf"
+    },
+    {
+      "nombre": "CARLO BEZZOLO SILVERIO",
+      "archivo": "asistentes/carlo-bezzolo-silverio.pdf"
+    },
+    {
+      "nombre": "CARLOS ACOSTA ORTIZ",
+      "archivo": "asistentes/carlos-acosta-ortiz.pdf"
+    },
+    {
+      "nombre": "CARLOS QUISPE LUNA",
+      "archivo": "asistentes/carlos-quispe-luna.pdf"
+    },
+    {
+      "nombre": "CARMEN GARCÍA ORTEGA",
+      "archivo": "asistentes/carmen-garcia-ortega.pdf"
+    },
+    {
+      "nombre": "DANIEL ICOCHEA CASTRO",
+      "archivo": "asistentes/daniel-icochea-castro.pdf"
+    },
+    {
+      "nombre": "FRANCESCO PEÑA GARCIA",
+      "archivo": "asistentes/francesco-pena-garcia.pdf"
+    },
+    {
+      "nombre": "LUIS DIAZ HANCCO",
+      "archivo": "asistentes/luis-diaz-hancco.pdf"
+    },
+    {
+      "nombre": "LUIS GARRO HERNANDEZ",
+      "archivo": "asistentes/luis-garro-hernandez.pdf"
+    },
+    {
+      "nombre": "LUIS IGNACIO ATARAMA",
+      "archivo": "asistentes/luis-ignacio-atarama.pdf"
+    },
+    {
+      "nombre": "MARCA PEÑA GARCÍA",
+      "archivo": "asistentes/marca-pena-garcia.pdf"
+    },
+    {
+      "nombre": "MARTHA NINA ESCALANTE",
+      "archivo": "asistentes/martha-nina-escalante.pdf"
+    },
+    {
+      "nombre": "MARTIN OCHOA CELIS",
+      "archivo": "asistentes/martin-ochoa-celis.pdf"
+    },
+    {
+      "nombre": "MIGUEL TINTAYA CONDORI",
+      "archivo": "asistentes/miguel-tintaya-condori.pdf"
+    },
+    {
+      "nombre": "PRETTA BONIFACIO CRUZ",
+      "archivo": "asistentes/pretta-bonifacio-cruz.pdf"
+    },
+    {
+      "nombre": "SERGIO NOLAZCO CHANGANAQUI",
+      "archivo": "asistentes/sergio-nolazco-changanaqui.pdf"
+    },
+    {
+      "nombre": "VICTOR QUINDE SAAVEDRA",
+      "archivo": "asistentes/victor-quinde-saavedra.pdf"
+    },
+    {
+      "nombre": "WILDER VERGARA ROBLES",
+      "archivo": "asistentes/wilder-vergara-robles.pdf"
+    }
+  ],
+  "talleristas": [
+    {
+      "nombre": "HUGO CASTILLO LAGOS",
+      "archivo": "talleristas/hugo-castillo-lagos.pdf"
+    }
+  ]
+}
