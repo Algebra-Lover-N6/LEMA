@@ -486,7 +486,7 @@
             const name = document.createElement('span');
             name.textContent = entry.nombre;
             const link = document.createElement('a');
-            link.href = 'certificados/' + entry.archivo;
+            link.href = entry.archivo;
             link.download = '';
             link.textContent = 'Descargar PDF';
             link.setAttribute('aria-label','Descargar certificado de ' + entry.nombre);
@@ -502,7 +502,7 @@
         }
         status.textContent = total + (total === 1 ? ' certificado encontrado.' : ' certificados encontrados.');
       }
-      fetch('certificados/catalogo.json', {cache:'no-cache'})
+      fetch('catalogo.json', {cache:'no-cache'})
         .then(response => { if (!response.ok) throw new Error('Catálogo no disponible'); return response.json(); })
         .then(data => {
           for (const category of categories) {
